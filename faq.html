@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ — Reading Lens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">RL</div>
+                <span>Reading Lens</span>
+            </a>
+            <nav>
+                <a href="faq.html">FAQ</a>
+                <a href="privacy.html">Privacy</a>
+                <a href="https://github.com/m9u/Reading-Lens/issues" target="_blank">Support</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="doc-hero">
+        <div class="container">
+            <h1>Frequently Asked Questions</h1>
+            <p>Can't find your answer? <a href="https://github.com/m9u/Reading-Lens/issues" target="_blank">Open an issue on GitHub.</a></p>
+        </div>
+    </section>
+
+    <section class="doc-body">
+        <div class="container doc-content">
+
+            <h2>Getting started</h2>
+
+            <div class="faq-item">
+                <h3>How do I enable the extension?</h3>
+                <p>Open the Reading Lens app and click <strong>Open Safari Extensions Settings</strong>. Find Reading Lens in the list and toggle it on. Then restart Safari — the extension will appear in your toolbar and start working automatically.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Where does the icon appear in Safari?</h3>
+                <p>In the Safari toolbar, next to the address bar. If you don't see it after restarting Safari, go to View → Customize Toolbar and drag the Reading Lens icon into the toolbar.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Does it work on every website?</h3>
+                <p>It works on any <code>http://</code> or <code>https://</code> page. It won't run on Safari's internal pages, the App Store, or local files. On pages with very little text (under 10 words) it will show a message instead of stats.</p>
+            </div>
+
+            <h2>Features</h2>
+
+            <div class="faq-item">
+                <h3>How is reading time calculated?</h3>
+                <p>Based on the article's word count at an average reading speed of 238 words per minute — a commonly cited average for adult readers of English. It rounds up to the nearest minute.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>What does grade level mean?</h3>
+                <p>The Flesch-Kincaid grade level is a readability formula that estimates the US school grade needed to understand a text. Grade 6 is easy everyday prose. Grade 12 is a high school senior level. Grade 14+ is academic or technical writing.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>What does the toolbar badge show?</h3>
+                <p>When you first open an article it shows reading time (e.g. <strong>8m</strong>). As you scroll it switches to your live progress percentage. When you finish it shows <strong>✓</strong>. The badge colour reflects the grade level — green for easy, orange for moderate, red for advanced.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Why is my progress stuck at a low percentage?</h3>
+                <p>Progress is based on how far you've scrolled through the article container. Some pages load content dynamically as you scroll, which can affect the calculation. Try scrolling through the full article and reopening the popup.</p>
+            </div>
+
+            <h2>History &amp; privacy</h2>
+
+            <div class="faq-item">
+                <h3>Where is my data stored?</h3>
+                <p>Entirely on your Mac, inside Safari's sandboxed local extension storage. Nothing is sent to any server. There are no accounts, no cloud sync, and no third-party services involved.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How do I delete my history?</h3>
+                <p>Open the extension popup → tap the settings icon (⚙️) → tap <strong>Reset all data</strong>. Tap again to confirm. This permanently removes all stored history, insights, and preferences.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>How long is my history kept?</h3>
+                <p>By default, forever. You can change this in Settings to 30 days, 90 days, 6 months, or 1 year. Older entries are pruned automatically when you change the setting.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Does uninstalling the extension delete my data?</h3>
+                <p>Yes. Removing the extension from Safari deletes all locally stored data permanently.</p>
+            </div>
+
+            <h2>Troubleshooting</h2>
+
+            <div class="faq-item">
+                <h3>The extension isn't showing up in my toolbar.</h3>
+                <p>Try restarting Safari after enabling the extension in Safari Settings → Extensions. If it still doesn't appear, go to View → Customize Toolbar and drag the Reading Lens button into the toolbar manually.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>The popup says "Open an article to analyze it."</h3>
+                <p>This appears when you open the popup on a page Reading Lens can't analyze — like a new tab, Safari's start page, or a page that hasn't fully loaded yet. Navigate to any article and try again.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>I found a bug or have a feature request.</h3>
+                <p><a href="https://github.com/m9u/Reading-Lens/issues" target="_blank">Open an issue on GitHub</a>. Please include your macOS version and Safari version, and describe what you expected vs. what happened.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-inner">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">RL</div>
+                <span>Reading Lens</span>
+            </a>
+            <nav class="footer-nav">
+                <a href="faq.html">FAQ</a>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="https://github.com/m9u/Reading-Lens/issues" target="_blank">Report an issue</a>
+            </nav>
+            <p class="footer-copy">© 2026 M9U. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
